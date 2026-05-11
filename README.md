@@ -29,7 +29,7 @@ Current driver:
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [AgriSenseIoT](https://github.com/savvyinsight/AgriSenseIoT) | Production IoT platform – data ingestion, alerts, dashboard | Go, EMQX, PostgreSQL, InfluxDB, Redis, Docker |
+| [agrisense](https://github.com/savvyinsight/agrisense) | Production IoT platform – data ingestion, alerts, dashboard | Go, EMQX, PostgreSQL, InfluxDB, Redis, Docker |
 | [high-performance-server](https://github.com/savvyinsight/high-performance-server) | HTTP server from scratch (Epoll ET + thread pool + timer) | C++, Linux, Epoll |
 | Student Management System | Cross-platform desktop app with multi-language, export | C++, Qt6, SQLite |
 
