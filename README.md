@@ -18,7 +18,7 @@
 No hype. Just working code.
 
 Current driver:  
-→ **[AgriSenseIoT](https://github.com/savvyinsight/AgriSenseIoT)** – open-source IoT monitoring platform  
+→ **[agrisense](https://github.com/savvyinsight/agrisense)** – open-source IoT monitoring platform  
 - 2,300+ req/s, <6ms P95 latency  
 - Device management, rule-based alerting, full Docker deployment  
 - Runs on a $10 VPS – built for small farms and edge environments
@@ -62,7 +62,6 @@ I don't post much, but I reply to real issues and genuine collaboration.
 
 - **Email:** atp19693@gmail.com  
 - **GitHub:** [savvyinsight](https://github.com/savvyinsight)  
-- **Blog (coming soon – global audience in English)**
 
 ---
 
