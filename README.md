@@ -1,7 +1,8 @@
 <div align="center">
   <h1>👋 Hi, I'm Richie</h1>
+  <img src="https://img.shields.io/badge/-Open%20to%20Work-brightgreen?style=for-the-badge" alt="Open to Work"/>
   <p>
-    <strong>Backend Engineer · Open Source Builder</strong><br/>
+    <strong>CS Graduate · Backend Engineer · Open Source Builder</strong><br/>
     <em>Building practical systems, one problem at a time</em>
   </p>
   <p>
@@ -22,6 +23,12 @@ Current driver:
 - 2,300+ req/s, <6ms P95 latency  
 - Device management, rule-based alerting, full Docker deployment  
 - Runs on a $10 VPS – built for small farms and edge environments
+
+I'm a CS graduate passionate about building efficient, scalable backend systems. I love contributing to open source and exploring low-level programming challenges. Currently seeking full-time opportunities in backend development and systems design.
+
+- 🌱 Always diving deeper into systems programming and architecture
+- 🤝 Happy to collaborate on interesting projects—reach out any time
+- 🎯 Open to work — actively seeking backend/systems development, AI, or anything that sparks curiosity
 
 ---
 
@@ -62,7 +69,8 @@ I don't post much, but I reply to real issues and genuine collaboration.
 
 - **Email:** atp19693@gmail.com  
 - **GitHub:** [savvyinsight](https://github.com/savvyinsight)  
+- **LinkedIn:** [Abudukaiyumu Yasen](https://www.linkedin.com/in/abudukaiyumu-yasen-807335387/)
 
 ---
 
-*“Build it. Run it. Document it. Then move to the next problem.”*
+*"Build it. Run it. Document it. Then move to the next problem."*
