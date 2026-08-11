@@ -1,6 +1,5 @@
 <div align="center">
   <h1>👋 Hi, I'm Richie</h1>
-  <img src="https://img.shields.io/badge/-Open%20to%20Work-brightgreen?style=for-the-badge" alt="Open to Work"/>
   <p>
     <strong>CS Graduate · Backend Engineer · Open Source Builder</strong><br/>
     <em>Building practical systems, one problem at a time</em>
