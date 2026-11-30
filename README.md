@@ -1,13 +1,6 @@
-<div align="center">
-  <p>
-    <em>Building practical systems, one problem at a time</em>
-  </p>
-</div>
----
-
 ### 🧭 What I'm Focused On
 
-**Production-ready backend systems that run on real constraints.**  
+**...**  
 No hype. Just working code.
 
 - 🌱 Always diving deeper into systems programming and architecture
