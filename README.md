@@ -1,15 +1,8 @@
 <div align="center">
-  <h1>👋 Hi, I'm Richie</h1>
   <p>
-    <strong>CS Graduate · Backend Engineer · Open Source Builder</strong><br/>
     <em>Building practical systems, one problem at a time</em>
   </p>
-  <p>
-    <code>C++</code> <code>Go</code> <code>Python</code>
-    <code>IoT</code> <code>MQTT</code> <code>Distributed Systems</code>
-  </p>
 </div>
-
 ---
 
 ### 🧭 What I'm Focused On
@@ -17,17 +10,9 @@
 **Production-ready backend systems that run on real constraints.**  
 No hype. Just working code.
 
-Current driver:  
-→ **[agrisense](https://github.com/savvyinsight/agrisense)** – open-source IoT monitoring platform  
-- 2,300+ req/s, <6ms P95 latency  
-- Device management, rule-based alerting, full Docker deployment  
-- Runs on a $10 VPS – built for small farms and edge environments
-
-I'm a CS graduate passionate about building efficient, scalable backend systems. I love contributing to open source and exploring low-level programming challenges. Currently seeking full-time opportunities in backend development and systems design.
-
 - 🌱 Always diving deeper into systems programming and architecture
 - 🤝 Happy to collaborate on interesting projects—reach out any time
-- 🎯 Open to work — actively seeking backend/systems development, AI, or anything that sparks curiosity
+- 🎯 actively seeking systems development, AI, or anything that sparks curiosity
 
 ---
 
