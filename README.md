@@ -1,53 +1,39 @@
-### 🧭 What I'm Focused On
-
-**...**  
-No hype. Just working code.
-
-- 🌱 Always diving deeper into systems programming and architecture
-- 🤝 Happy to collaborate on interesting projects—reach out any time
-- 🎯 actively seeking systems development, AI, or anything that sparks curiosity
+<div align="center">
+  <h1>👋 Hi, I'm Richie</h1>
+  <p>
+    <strong>Backend Engineer · AI Evaluation</strong><br/>
+    <em>Building practical systems and evaluating how AI models solve coding problems</em>
+  </p>
+  <p>
+    <code>C++</code> <code>Go</code> <code>Python</code>
+    <code>AI Evaluation</code> <code>Backend Systems</code>
+  </p>
+</div>
 
 ---
 
-### 📦 Projects
+### 🧪 Current Work: Evaluating AI Models
+
+I design coding questions, test them across several AI models, and create rubrics to evaluate their responses. I then compare results to identify recurring strengths, weaknesses, and failure patterns. I’m continuing to explore how to make this evaluation process more systematic and automated.
+
+### 📦 Selected Projects
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [agrisense](https://github.com/savvyinsight/agrisense) | Production IoT platform – data ingestion, alerts, dashboard | Go, EMQX, PostgreSQL, InfluxDB, Redis, Docker |
-| [high-performance-server](https://github.com/savvyinsight/high-performance-server) | HTTP server from scratch (Epoll ET + thread pool + timer) | C++, Linux, Epoll |
-| Student Management System | Cross-platform desktop app with multi-language, export | C++, Qt6, SQLite |
+| [agrisense](https://github.com/savvyinsight/agrisense) | IoT monitoring platform for data ingestion, alerts, and dashboards | Go, EMQX, PostgreSQL, InfluxDB, Redis, Docker |
+| [high-performance-server](https://github.com/savvyinsight/high-performance-server) | HTTP server built from scratch with epoll, an event loop, and a thread pool | C++, Linux, Epoll |
+| Student Management System | Cross-platform desktop app with multilingual support and data export | C++, Qt6, SQLite |
 
-More on [repositories](https://github.com/savvyinsight?tab=repositories).
+More on [my repositories](https://github.com/savvyinsight?tab=repositories).
 
----
+### 🔍 Interests
 
-### 🔜 Problems I'm exploring (experimental / no production code yet)
+- Automated evaluation of AI models and coding agents
+- Backend and distributed systems
+- Systems programming
 
-I'm curious about making IoT systems **smarter without expensive hardware**:
+### 📫 Contact
 
-- **Session memory for agents**: How to retain context without resending full history? → experimenting with RAG + vector DB on CPU.
-- **Low-cost anomaly detection**: Can a tiny LLM (3B) on a $10 VPS suggest useful alert thresholds? → learning Ollama + Go embedding.
-
-These are learning explorations. I'll share what works (and what fails).
-
----
-
-### 🔧 How I Work
-
-- Solve one concrete problem at a time
-- Fast iteration, then public documentation
-- Learn only what the current problem requires
-
----
-
-### 📫 Connect
-
-I don't post much, but I reply to real issues and genuine collaboration.
-
-- **Email:** atp19693@gmail.com  
-- **GitHub:** [savvyinsight](https://github.com/savvyinsight)  
+- **Email:** atp19693@gmail.com
+- **GitHub:** [savvyinsight](https://github.com/savvyinsight)
 - **LinkedIn:** [Abudukaiyumu Yasen](https://www.linkedin.com/in/abudukaiyumu-yasen-807335387/)
-
----
-
-*"Build it. Run it. Document it. Then move to the next problem."*
