@@ -34,6 +34,4 @@ More on [my repositories](https://github.com/savvyinsight?tab=repositories).
 
 ### 📫 Contact
 
-- **Email:** atp19693@gmail.com
 - **GitHub:** [savvyinsight](https://github.com/savvyinsight)
-- **LinkedIn:** [Abudukaiyumu Yasen](https://www.linkedin.com/in/abudukaiyumu-yasen-807335387/)
